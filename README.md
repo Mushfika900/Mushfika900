@@ -72,6 +72,7 @@ I'm an aspiring software engineer from Bangladesh, passionate about technology, 
 
 
 
+
 ## 📊 GitHub Activity
 
 <p align="center">
@@ -80,3 +81,13 @@ I'm an aspiring software engineer from Bangladesh, passionate about technology, 
 
 ---
 
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/afiamushfika/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mushfika900)
+
+---
+
+<p align="center">
+  <i>Code with purpose. Create with passion. Grow with curiosity.</i>
+</p>
