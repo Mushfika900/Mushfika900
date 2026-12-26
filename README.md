@@ -49,25 +49,7 @@ I'm an aspiring software engineer from Bangladesh, passionate about technology, 
 
 ---
 
-## 🚀 Currently Working On
 
-### Hisab360
-
-**Personal Finance & Daily Expense Management System**
-
-A practical web application designed to simplify personal financial management.
-
-- Income & Expense Management
-- Wallet Management
-- Monthly Budget Planning
-- Savings Management
-- Financial Dashboard
-
-**Tech Stack:** PHP, Laravel, MySQL, Blade, Tailwind CSS
-
-**Status:** Under Development
-
----
 
 ## 📊 GitHub Statistics
 
