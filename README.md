@@ -18,7 +18,7 @@ I'm an aspiring software engineer from Bangladesh, passionate about technology, 
 - 💻 Interested in Software Engineering and Web Development
 - 🌱 Currently improving my skills in PHP and Laravel
 - 🚀 Building real-world, database-driven applications
-- 🎨 Passionate about art, creativity, and design
+- 🎨 Passionate about art, creativity and design
 - 🎯 Focused on continuous learning and professional growth
 - 💡 Enjoy solving problems and exploring new technologies
 
