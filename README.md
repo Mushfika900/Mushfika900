@@ -16,9 +16,9 @@ Aspiring Software Engineer | Creative Thinker | Passionate Learner
 I'm an aspiring software engineer from Bangladesh, passionate about technology, creativity, and building practical software solutions.
 
 - 💻 Interested in Software Engineering and Web Development
-- 🌱 Currently improving my skills in PHP and Laravel
+- 🌱 Exploring PHP and Laravel
 - 🚀 Building real-world, database-driven applications
-- 🎨 Passionate about art, creativity and design
+- 🎨 Passionate about art, creativity, and design
 - 🎯 Focused on continuous learning and professional growth
 - 💡 Enjoy solving problems and exploring new technologies
 
@@ -48,30 +48,6 @@ I'm an aspiring software engineer from Bangladesh, passionate about technology, 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
-
-
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mushfika900&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mushfika900&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mushfika900&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Mushfika900&theme=tokyo-night&hide_border=true)](https://github.com/Mushfika900)
-
----
-
-
-
 
 ## 📊 GitHub Activity
 
