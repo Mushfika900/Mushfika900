@@ -70,16 +70,8 @@ I'm an aspiring software engineer from Bangladesh, passionate about technology, 
 
 ---
 
+
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mushfika900-181717?style=for-the-badge&logo=github)](https://github.com/Mushfika900)
-
----
-
-<p align="center">
-  <i>Code with purpose. Create with passion. Grow with curiosity.</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mushfika900&label=Profile%20Views&color=7aa2f7&style=flat" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/afiamushfika/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mushfika900)
